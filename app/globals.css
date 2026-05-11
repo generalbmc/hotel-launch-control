@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f6f7f3;
+  --foreground: #1d2521;
+  --surface: #ffffff;
+  --surface-muted: #eef1ea;
+  --border: #d8ded1;
+  --primary: #1f5f4a;
+  --primary-foreground: #ffffff;
+  --accent: #b59a5b;
+  --accent-soft: #efe7d3;
+  --danger: #b42318;
+  --warning: #b7791f;
+  --success: #247a52;
+  --muted: #66736b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-danger: var(--danger);
+  --color-warning: var(--warning);
+  --color-success: var(--success);
+  --color-muted: var(--muted);
+  --font-sans: Inter, Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    linear-gradient(135deg, rgba(31, 95, 74, 0.08), transparent 34%),
+    linear-gradient(180deg, #f7f8f4 0%, #edf1ea 100%);
+  color: var(--foreground);
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(31, 95, 74, 0.18);
+}
+
+table {
+  overflow-wrap: normal;
+}
